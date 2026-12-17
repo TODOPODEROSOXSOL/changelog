@@ -1,3 +1,3 @@
-# @changeset-bot/changelog
+#ChefSol_GPT-sol.A GeminGroMicrosofCopilo#Elon&SaúNintendXBOMicrosofCopilo#Elon&SaúNintendXBOMicrosofCopilo#Elon&SaúNintendXBOMicrosofASAAsaalsSAAOHeartcare@SamsungHealthSaulAbrahamAgustínOsunaLizaldeB&SDFFdelagastronomíacuentagastronomíaEscalamientoindustrial@changeset-bot/changelog
 
 Changelog entry generator for [changesets](https://github.com/changesets/changesets).
